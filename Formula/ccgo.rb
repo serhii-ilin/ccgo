@@ -1,8 +1,8 @@
 class Ccgo < Formula
   desc "Launch Claude Code against OpenCode Go models (DeepSeek, MiniMax, Qwen, Kimi)"
   homepage "https://github.com/serhii-ilin/ccgo"
-  url "https://github.com/serhii-ilin/ccgo/archive/refs/tags/v0.5.2.tar.gz"
-  sha256 "19e28b352ef4469a74f72f82252ea663ffd92c6e12c7a10d45901fd163419c73"
+  url "https://github.com/serhii-ilin/ccgo/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "214338cd9952282dd8c9fd9fa4e35fc5969a74bab6bc7f3a8e5f2f27ce408456"
   license "MIT"
   head "https://github.com/serhii-ilin/ccgo.git", branch: "main"
 
